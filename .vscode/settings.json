@@ -1,0 +1,4 @@
+// Esto hace que VS Code use TypeScript 5.4.2 del proyecto. También seleccioné Use Workspace Version en el editor.
+{
+    "js/ts.tsdk.path": "node_modules/typescript/lib"
+}
